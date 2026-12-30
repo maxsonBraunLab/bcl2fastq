@@ -2,6 +2,8 @@
 
 This repo contains a workflow that takes sequencing output from an Illumina sequencer, uses bcl2fastq to demultiplex reads and convert them to FASTQ format, and runs basic quality control on the raw data.
 
+**NOTE:** A newer BCL Convert workflow is [available here](https://github.com/maxsonBraunLab/bclconvert). This BCL Convert workflow replaces the bcl2fastq workflow, which will be archived.
+
 ## Part A: Setup
 
 **NOTE:** Some of the setup instructions are tailored for Maxson and Braun Lab needs and for working on Oregon Health and Science University's Linux-based high-performance computing cluster (ARC, formerly Exacloud). If you have access to another computing cluster, then some steps may need to be modified accordingly.
